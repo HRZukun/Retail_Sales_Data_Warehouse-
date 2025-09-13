@@ -1,0 +1,137 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>My Responsive Website</title>
+
+</head>
+
+
+<!-- <style>
+  *{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+.men{
+  display: none;
+}
+header h1{
+  display: inline;
+  text-align: center;
+}
+</style>
+  <header>
+  <h1>Nav</h1>
+  <nav>
+    <button class="men">🔳</button>
+    <ul>
+      <li><a href="">home</a></li>
+      <li><a href="">home</a></li>
+      <li><a href="">home</a></li>
+
+    </ul>
+  </nav>
+</header> -->
+
+
+ <style>/* Basic Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  line-height: 1.6;
+  background-color: #f4f4f4;
+  color: #333;
+}
+
+header {
+  background-color: #333;
+  color: #fff;
+  padding: 1rem;
+}
+
+header h1 {
+  text-align: center;
+}
+
+nav {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+#menu-toggle {
+  display: none;
+  background: none;
+  border: none;
+  font-size: 1.5rem;
+  color: white;
+  margin-right: 1rem;
+}
+
+#nav-list {
+  list-style: none;
+  display: flex;
+  gap: 1rem;
+}
+
+#nav-list li a {
+  color: white;
+  text-decoration: none;
+  padding: 0.5rem;
+}
+
+
+/* Responsive Design */
+@media (max-width: 600px) {
+  #nav-list {
+    display: none;
+    flex-direction: column;
+    width: 100%;
+    background-color: #444;
+  }
+
+  #nav-list.show {
+    display: flex;
+  }
+
+  #menu-toggle {
+    display: block;
+  }
+
+  nav {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}</style>
+<body>
+  <header>
+    <h1>Welcome to My Website</h1>
+    <nav>
+      <button id="menu-toggle">💨</button>
+      <ul id="nav-list">
+        <li><a href="#">Home</a></li>
+        <li><a href="#">About</a></li>
+        <li><a href="#">Services</a></li>
+        <li><a href="#">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <script >
+    // Toggle navigation menu on small screens
+document.getElementById("menu-toggle").addEventListener("click", function () {
+  const navList = document.getElementById("nav-list");
+  navList.classList.toggle("show");
+});
+</script>
+</body>
+</html>
